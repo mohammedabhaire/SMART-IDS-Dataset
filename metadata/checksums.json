@@ -1,0 +1,25 @@
+{
+  "note": "SHA-256 of the CSV content, not of the .gz file",
+  "files": {
+    "data/train.csv.gz": {
+      "sha256": "a1644af1fd9d3679f766dbf32250e24fb72f98cfe8e4ffb85bb1c6d81adafd0f",
+      "rows": 152632
+    },
+    "data/val.csv.gz": {
+      "sha256": "f737e6737396a10a57d7976dcea302a35b836e26db827718ef48b873026f6121",
+      "rows": 46053
+    },
+    "data/test.csv.gz": {
+      "sha256": "31e821443aeb70464055f20665822ebc22b75ea419b1f16f45c9db8ecd727006",
+      "rows": 55262
+    },
+    "data/audit.csv.gz": {
+      "sha256": "5367659a61f1d9388f66c60b261612969e26e5e5d8183a7c3c9878a168a72da7",
+      "rows": 254037
+    },
+    "data/attack_windows.csv": {
+      "sha256": "3e676ea523e2885fbfa1706c5b1a20a745b50907de743b442282c61f132278c9",
+      "rows": 80
+    }
+  }
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Smart-IDS Dataset"
+version: "1.0"
+date-released: "2026-12-30"
+license: CC-BY-4.0
+url: "https://github.com/mohammedabhaire/SMART-IDS-Dataset"
+repository-code: "https://github.com/mohammedabhaire/SMART-IDS-Dataset"
+authors:
+  - family-names: "Mousa Ali"
+    given-names: "Mohammed Aiad"
+    affiliation: "University of Benghazi"
+  - family-names: "Aljaly"
+    given-names: "Moad Ismael Ibrahim"
+    affiliation: "University of Benghazi"
+abstract: >-
+  A labelled network-flow dataset for intrusion detection, recorded in a Mininet network:
+  253,947 flows, benign traffic and 11 attack classes, 85 recordings, split by recording.
+keywords:
+  - intrusion detection
+  - network traffic
+  - machine learning
+  - Mininet
+  - CICFlowMeter

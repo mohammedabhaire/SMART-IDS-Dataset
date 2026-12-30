@@ -1,0 +1,1569 @@
+{
+  "built_utc": "20261129T205328Z",
+  "runs": [
+    {
+      "scenario": "D1-BENIGN",
+      "run": "run1",
+      "day": "D1",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D1-BENIGN/run1/flows/flows_combined.csv",
+      "flows_sha256": "40dfb250fee5172a112e0af8086806546f2f81d9085627a98182c11284ce2a0f",
+      "rows": 11974
+    },
+    {
+      "scenario": "D1-BENIGN",
+      "run": "run2",
+      "day": "D1",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D1-BENIGN/run2/flows/flows_combined.csv",
+      "flows_sha256": "b6b1bc03ae850e61b3b1c4f8c0173ee70eace31e2ab8b0682526cefd47a35a31",
+      "rows": 13950
+    },
+    {
+      "scenario": "D1-BENIGN",
+      "run": "run3",
+      "day": "D1",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D1-BENIGN/run3/flows/flows_combined.csv",
+      "flows_sha256": "cbee9c414b2086931dbeb0f29ad19237554abb600fda0b00b6ba555ea18068f6",
+      "rows": 16828
+    },
+    {
+      "scenario": "D1-BENIGN",
+      "run": "run4",
+      "day": "D1",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D1-BENIGN/run4/flows/flows_combined.csv",
+      "flows_sha256": "7c1444ec53f21bbd104dc4efa5a1f8113e33d200c788d5ac593049a11d86db6d",
+      "rows": 12881
+    },
+    {
+      "scenario": "D1-BENIGN",
+      "run": "run5",
+      "day": "D1",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D1-BENIGN/run5/flows/flows_combined.csv",
+      "flows_sha256": "0912141385453e81137e6dd7316a203c04cd729cdf045bec9e74d96dc8a0b2c7",
+      "rows": 15310
+    },
+    {
+      "scenario": "D2-FTP",
+      "run": "run1",
+      "day": "D2",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-FTP/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "754de91608be56a68f4347dd02e7dff840dd470f1bbf1504f09678bf91ed7913",
+      "rows": 1411
+    },
+    {
+      "scenario": "D2-FTP",
+      "run": "run2",
+      "day": "D2",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-FTP/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "c697e04517e0b3772d7c4404fcd013377928470a9b6d4edd6fe4c2bdba3ccc6f",
+      "rows": 2028
+    },
+    {
+      "scenario": "D2-FTP",
+      "run": "run3",
+      "day": "D2",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-FTP/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "000c74fd7677a454c725caaa2b67ed1b7866586fd61047fd1154a11462689e1d",
+      "rows": 2549
+    },
+    {
+      "scenario": "D2-FTP",
+      "run": "run4",
+      "day": "D2",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-FTP/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "61a1fa18ca648cfa3d1f68c83a994d6097dd443d0b05d5c4dfc1ce39f1140251",
+      "rows": 1731
+    },
+    {
+      "scenario": "D2-FTP",
+      "run": "run5",
+      "day": "D2",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-FTP/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "f4596179bb2f09ce6f30a4dbea75518c981991b871b3949c143e0b094ab5e8b4",
+      "rows": 2268
+    },
+    {
+      "scenario": "D2-SSH",
+      "run": "run1",
+      "day": "D2",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-SSH/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "db0a93254d2a70c1df27ad32c59c6b2fb31f2ed70958099e9d47019d209ba637",
+      "rows": 739
+    },
+    {
+      "scenario": "D2-SSH",
+      "run": "run2",
+      "day": "D2",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-SSH/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "0f553e9be13e1503f0d605232e808539bd5e3bfd6c194525e849689cf869fd10",
+      "rows": 1037
+    },
+    {
+      "scenario": "D2-SSH",
+      "run": "run3",
+      "day": "D2",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-SSH/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "8240d34278ba33a8e64ff51f1bb28dd40b8a7617f7053fa8086b38ce3f4bc825",
+      "rows": 1337
+    },
+    {
+      "scenario": "D2-SSH",
+      "run": "run4",
+      "day": "D2",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-SSH/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "6b5309413754862b69f033da0a5f785f5cb6fe2229c265a433117ac9ba4da968",
+      "rows": 887
+    },
+    {
+      "scenario": "D2-SSH",
+      "run": "run5",
+      "day": "D2",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D2-SSH/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "35039a9b243ec52a3b5df98f4664a810f0e560273f42ebd8bea59b3c6aed2327",
+      "rows": 1189
+    },
+    {
+      "scenario": "D3-DDOS",
+      "run": "run1",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-DDOS/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "2a96b03ce890bff6da7b9b2adf0783ec74e90235c52b57d60197d18533464d90",
+      "rows": 1657
+    },
+    {
+      "scenario": "D3-DDOS",
+      "run": "run2",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-DDOS/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "e5d33889942dd86257deca9fa639c455ece6cadce0dd94909261cd80f5b307ef",
+      "rows": 2326
+    },
+    {
+      "scenario": "D3-DDOS",
+      "run": "run3",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-DDOS/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "ad06d1d4aefb57020958ee251581fb3a9bdfab452619fbd45e0974de51e6eb6e",
+      "rows": 3025
+    },
+    {
+      "scenario": "D3-DDOS",
+      "run": "run4",
+      "day": "D3",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-DDOS/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "2c635934af01fe9267e0fa110e53f034b538754e1814dc8b7b26e7621a27e466",
+      "rows": 2013
+    },
+    {
+      "scenario": "D3-DDOS",
+      "run": "run5",
+      "day": "D3",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-DDOS/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "001d17d3b7aa5696f38605f5e670c86e2cde054443b43a16c790f68118dfd5ec",
+      "rows": 2687
+    },
+    {
+      "scenario": "D3-GOLDENEYE",
+      "run": "run1",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-GOLDENEYE/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "1404dbcf84f0e43ef266a1da2be55ce6117846d6486ea1e69c8d1972eede31cf",
+      "rows": 8701
+    },
+    {
+      "scenario": "D3-GOLDENEYE",
+      "run": "run2",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-GOLDENEYE/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "5658d1da0b912c6408bdb441c62c60e1d281482d9e544df35e8cc5b15c3978f4",
+      "rows": 11769
+    },
+    {
+      "scenario": "D3-GOLDENEYE",
+      "run": "run3",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-GOLDENEYE/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "f126792974527bfd8d99d2b0d94d8f71fbfa67e590785cefaa85a04df0b9c0df",
+      "rows": 13375
+    },
+    {
+      "scenario": "D3-GOLDENEYE",
+      "run": "run4",
+      "day": "D3",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-GOLDENEYE/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "fcf15d48cee8588d0bdce3e0537ed5a270d688e5e708ad5b232cbe11cec4ff09",
+      "rows": 10231
+    },
+    {
+      "scenario": "D3-GOLDENEYE",
+      "run": "run5",
+      "day": "D3",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-GOLDENEYE/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "5b79bdc4a9210c8692aa3770768b0494705e5bdcd60d8c8e01848b304d1caeb9",
+      "rows": 12678
+    },
+    {
+      "scenario": "D3-HULK",
+      "run": "run1",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-HULK/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "fdf25dac7f7f12e9d4be7bc26b0d630a207f2be59626a814c0e7141531e2818c",
+      "rows": 8747
+    },
+    {
+      "scenario": "D3-HULK",
+      "run": "run2",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-HULK/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "3cfc14e7469f68221c67af0c623b0c9c200c9944641a967257ef8a1552f98aed",
+      "rows": 12011
+    },
+    {
+      "scenario": "D3-HULK",
+      "run": "run3",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-HULK/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "9b4084488f5bcecc0bb04715d811a90d5ff15ea5732a91aabe55cd052f2b3bcf",
+      "rows": 14040
+    },
+    {
+      "scenario": "D3-HULK",
+      "run": "run4",
+      "day": "D3",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-HULK/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "e2e4653467ba9acfaeb960e502d8acfbd13eff0019f241dfcce957bae9d6bb58",
+      "rows": 10120
+    },
+    {
+      "scenario": "D3-HULK",
+      "run": "run5",
+      "day": "D3",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-HULK/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "90f1eb64b41e46d72728df64dc9b90b92106af830d918539a5cc3ee51510a12f",
+      "rows": 12761
+    },
+    {
+      "scenario": "D3-SLOWHTTP",
+      "run": "run1",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWHTTP/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "951e90a9a457c4960e32988e82c97b3717f514de54776e571c88e0d84b181923",
+      "rows": 599
+    },
+    {
+      "scenario": "D3-SLOWHTTP",
+      "run": "run2",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWHTTP/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "f073f903a20572349fe24509ff44b62e0bc56159aa8e23e24b7e8cfc36c45d37",
+      "rows": 533
+    },
+    {
+      "scenario": "D3-SLOWHTTP",
+      "run": "run3",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWHTTP/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "472a0ad3be12e2b4eef2909e1b4da1a6b475ac6b075a972fca178473569a757c",
+      "rows": 917
+    },
+    {
+      "scenario": "D3-SLOWHTTP",
+      "run": "run4",
+      "day": "D3",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWHTTP/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "98d127f33a5f9896a1173ab018d5820ae1dbcebae9fc469a1e5717f915b3cb51",
+      "rows": 717
+    },
+    {
+      "scenario": "D3-SLOWHTTP",
+      "run": "run5",
+      "day": "D3",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWHTTP/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "cc21d8cdef074189b1598e26cb33b84162331cf7aafbe126675b255490e632df",
+      "rows": 501
+    },
+    {
+      "scenario": "D3-SLOWLORIS",
+      "run": "run1",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWLORIS/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "c47ad9414259e292698167b48752eebeb05bab6cca5fea47af323d74f3bba87a",
+      "rows": 599
+    },
+    {
+      "scenario": "D3-SLOWLORIS",
+      "run": "run2",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWLORIS/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "5bc3824c55cc8f6f8e0366787dfe87f0442f612247cb82ad265ad5093a374b68",
+      "rows": 837
+    },
+    {
+      "scenario": "D3-SLOWLORIS",
+      "run": "run3",
+      "day": "D3",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWLORIS/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "0986526a57d81d12f0408ba12e769a5357a9a778a44b672f054253b951fd7e04",
+      "rows": 557
+    },
+    {
+      "scenario": "D3-SLOWLORIS",
+      "run": "run4",
+      "day": "D3",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWLORIS/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "fdcccd746ad7d1d3eaea53ff40e277b1343beea005122a1dad208d056d340bc1",
+      "rows": 717
+    },
+    {
+      "scenario": "D3-SLOWLORIS",
+      "run": "run5",
+      "day": "D3",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D3-SLOWLORIS/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "26f43bdba9c802af6cc15412d8dde01dd7d13456937033c533566bbecf90072e",
+      "rows": 566
+    },
+    {
+      "scenario": "D4-BRUTE",
+      "run": "run1",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-BRUTE/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "f6fbdc1db499c78ff42f60b6a620ceb2c98efe71e0cd7cdbf26713f513ebecaf",
+      "rows": 459
+    },
+    {
+      "scenario": "D4-BRUTE",
+      "run": "run2",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-BRUTE/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "7cc682c6ee9965c0d72c3fe5173a2430ba021461a192f53b239965d8b25853f7",
+      "rows": 637
+    },
+    {
+      "scenario": "D4-BRUTE",
+      "run": "run3",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-BRUTE/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "431523df5af88174a6e898ab6431ce2ddc4db809f8ab11dbf7a9662012a59297",
+      "rows": 817
+    },
+    {
+      "scenario": "D4-BRUTE",
+      "run": "run4",
+      "day": "D4",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-BRUTE/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "78f9f91b86981245eeb7324aa69605015b911803f8c297f20d3aabe90b92582b",
+      "rows": 547
+    },
+    {
+      "scenario": "D4-BRUTE",
+      "run": "run5",
+      "day": "D4",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-BRUTE/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "02444a79c3086a9305a03db9abe423d976c74e55f63d85e7780e4d773fd97d4e",
+      "rows": 729
+    },
+    {
+      "scenario": "D4-SQLI",
+      "run": "run1",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-SQLI/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "d8db170728e72ff4e2cad9241ab6f498a3479d04e96dab49c5995a1c531a385c",
+      "rows": 459
+    },
+    {
+      "scenario": "D4-SQLI",
+      "run": "run2",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-SQLI/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "262de69b131830ce4d2833195ca460629e51c0738850839c811960d85a273c29",
+      "rows": 637
+    },
+    {
+      "scenario": "D4-SQLI",
+      "run": "run3",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-SQLI/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "a2d984e7c7f5b40807a27bad5fbd922fd9e025d58f41dd946d185d8314157421",
+      "rows": 817
+    },
+    {
+      "scenario": "D4-SQLI",
+      "run": "run4",
+      "day": "D4",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-SQLI/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "3be32ad7407ec9a37ff753f66b1b8008fdf574e63b03f9abdaec29a2a1a93eee",
+      "rows": 547
+    },
+    {
+      "scenario": "D4-SQLI",
+      "run": "run5",
+      "day": "D4",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-SQLI/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "d83f620f62e41846fa83c7fd071c2af8ef6339d541df223adb1522723ad4672b",
+      "rows": 729
+    },
+    {
+      "scenario": "D4-XSS",
+      "run": "run1",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-XSS/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "68fec3bdde70d91d16bf66d50717379b76d8b66f4bce02b12b032ca02391a1f3",
+      "rows": 459
+    },
+    {
+      "scenario": "D4-XSS",
+      "run": "run2",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-XSS/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "c1d60e1b544f589911ae1f1bce7e5098c68d925da4da171752694e960903afe7",
+      "rows": 637
+    },
+    {
+      "scenario": "D4-XSS",
+      "run": "run3",
+      "day": "D4",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-XSS/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "f2d312cefe3c69c4d4c6b9c140ea3945fc955f8d21dafe3373138666a93ab736",
+      "rows": 817
+    },
+    {
+      "scenario": "D4-XSS",
+      "run": "run4",
+      "day": "D4",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-XSS/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "68f48b402365e5fd8daf224723c3ed108533845a332163facc3f79e713f34200",
+      "rows": 547
+    },
+    {
+      "scenario": "D4-XSS",
+      "run": "run5",
+      "day": "D4",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D4-XSS/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "d9fea6d03b0f07bb30e7ae7c6c97d3466e9e47fcf1a3568353eeb4c6be515ce4",
+      "rows": 729
+    },
+    {
+      "scenario": "D5-ACK",
+      "run": "run1",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-ACK/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "7b9075383cca1f1852bb91429893ffc9ae39bafb429d11ed100b6494b219c1c1",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-ACK",
+      "run": "run2",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-ACK/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "ff88e8d4720317a3d7910e1e8f037432c200597d81c466c7a80bd42def355766",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-ACK",
+      "run": "run3",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-ACK/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "c1678d7341fdd557fc80117a1b532f8f1d77e70f58e7dca7a5a1703f034b91f0",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-ACK",
+      "run": "run4",
+      "day": "D5",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-ACK/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "6a26ed9306a8c8d2327595dc36f06b291c05dc05e6fd05e12cef16e364e5be91",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-ACK",
+      "run": "run5",
+      "day": "D5",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-ACK/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "c1254172f5bb1bd6096e6d28ef09a2b412c80ddfd835daaa606fac53c9623d68",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-FIN",
+      "run": "run1",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-FIN/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "597ccd7c5e62e13c7fef0ae70f7c166b50719197ff18e80587843107a6e6728f",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-FIN",
+      "run": "run2",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-FIN/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "c45800f632a3cfeef75c6c2ec288fe298bbd04a8311c7c6e5913b2bfc2a1e848",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-FIN",
+      "run": "run3",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-FIN/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "f040802e9ad5ae134d437563f07981b0dcf41849ae30abfd5560c77542ca9b32",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-FIN",
+      "run": "run4",
+      "day": "D5",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-FIN/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "3594fcd7a9d4802e75d741d00b429e425cbc8f8422dc56ed66765c19a697410a",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-FIN",
+      "run": "run5",
+      "day": "D5",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-FIN/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "2a8d489a8cc90e949e11909530a22e27c47f230bcc980f4b40c8088d915ea65e",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-NULL",
+      "run": "run1",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-NULL/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "58e5635311a4ea6a650386c73f0b3600263e08dd42b24eee414eef351d1bfc4d",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-NULL",
+      "run": "run2",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-NULL/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "65aec9ed1970b25bae237bd4f5c0f1ba9f9cbf1d423e9a3aa985b85610dd29ed",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-NULL",
+      "run": "run3",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-NULL/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "7a6bb4e0831295f743d514e41bdd96ecee376518917c6eaaf500b22c6e4e7de7",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-NULL",
+      "run": "run4",
+      "day": "D5",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-NULL/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "ec3f7e5e33ed8391c1b64395d70dff572740fa01cc3fab46523f36ba8e7e6163",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-NULL",
+      "run": "run5",
+      "day": "D5",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-NULL/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "85e5e50cf71da008a85fe9acf63571654e50420f5acd58449c3567b8a22d7c98",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-SYN",
+      "run": "run1",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-SYN/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "4f301245e278bea6ee5d04a1e3ddc7edf8eccdc9c8d3fc823e9deb7e86ce8236",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-SYN",
+      "run": "run2",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-SYN/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "914de563fc1cf94cad951f068fd3816a7323a92edb82e210de4feff8329fe529",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-SYN",
+      "run": "run3",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-SYN/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "17e98ad2d0668d0192278458ad176f9bef6cff20e31472f8563d554545d18f85",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-SYN",
+      "run": "run4",
+      "day": "D5",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-SYN/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "d48b2f4703e0a5947578d6898f159580d874e7d3ba8ab9107362704ce3215646",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-SYN",
+      "run": "run5",
+      "day": "D5",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-SYN/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "f3681e5528a35686061fdfa9cad718ce4c9939d297716a05f08f3d7fdc70b47d",
+      "rows": 1025
+    },
+    {
+      "scenario": "D5-UDP",
+      "run": "run1",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-UDP/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "65c8aaf121731c0a7f2a29d2fd21f62d730d787d9aeda344e02e50cac061399e",
+      "rows": 19
+    },
+    {
+      "scenario": "D5-UDP",
+      "run": "run2",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-UDP/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "c5c63c48949ba05ec8584a68c248f5a0c7ca18f826880c1476afe61f62112b2b",
+      "rows": 17
+    },
+    {
+      "scenario": "D5-UDP",
+      "run": "run3",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-UDP/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "81c1beca0cba8652f4749e11943755cf5ca8d8907e73e78e1a0bb1465d95049d",
+      "rows": 17
+    },
+    {
+      "scenario": "D5-UDP",
+      "run": "run4",
+      "day": "D5",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-UDP/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "4a07be06ebda0f81a1493a162864fb50b2d7bc4dcabdbdbeafb6eb8364b5d1ce",
+      "rows": 17
+    },
+    {
+      "scenario": "D5-UDP",
+      "run": "run5",
+      "day": "D5",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-UDP/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "0edc35523fbcf908f63ec34e5dcf3451d5a523599369f60ec23c8d7d8ca73689",
+      "rows": 17
+    },
+    {
+      "scenario": "D5-XMAS",
+      "run": "run1",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-XMAS/run1/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "1a895e04db578918f6c7f8ffab2338f95d2ff2c1de3f5328328e6fa29f3838f1",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-XMAS",
+      "run": "run2",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-XMAS/run2/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "27a0a8f01bc1bd7123e5be73bdd32246cde803fcb3882dae0f6f51421d0c3910",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-XMAS",
+      "run": "run3",
+      "day": "D5",
+      "split": "train",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-XMAS/run3/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "98290da37bddc36bdf27e0bde60f7128d4a5a6436cecc831cad66c28606bc246",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-XMAS",
+      "run": "run4",
+      "day": "D5",
+      "split": "val",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-XMAS/run4/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "718aed42a11019e9343d7233950575db6208c4c021c410bf4052ddfc3c859c45",
+      "rows": 1022
+    },
+    {
+      "scenario": "D5-XMAS",
+      "run": "run5",
+      "day": "D5",
+      "split": "test",
+      "validation_status": "passed",
+      "flows_csv": "data/pilot/D5-XMAS/run5/flows/hsrv-eth0.pcap_Flow.csv",
+      "flows_sha256": "a7d25d524a9d87b55f5ac05261acbbc400fdd8a35e996eefcaddce684b41a673",
+      "rows": 1022
+    }
+  ],
+  "feature_count": 77,
+  "features": [
+    "Protocol",
+    "Flow Duration",
+    "Total Fwd Packet",
+    "Total Bwd packets",
+    "Total Length of Fwd Packet",
+    "Total Length of Bwd Packet",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Packet Length Min",
+    "Packet Length Max",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Fwd Segment Size Avg",
+    "Bwd Segment Size Avg",
+    "Fwd Bytes/Bulk Avg",
+    "Fwd Packet/Bulk Avg",
+    "Fwd Bulk Rate Avg",
+    "Bwd Bytes/Bulk Avg",
+    "Bwd Packet/Bulk Avg",
+    "Bwd Bulk Rate Avg",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "FWD Init Win Bytes",
+    "Bwd Init Win Bytes",
+    "Fwd Act Data Pkts",
+    "Fwd Seg Size Min",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "dropped_identity": [
+    "Flow ID",
+    "Src IP",
+    "Src Port",
+    "Dst IP",
+    "Timestamp"
+  ],
+  "dst_port_included": false,
+  "original_label_dropped": true,
+  "labels": {
+    "BENIGN": 72645,
+    "EXCLUDED_ARTIFACT": 90,
+    "FTP-Patator": 9798,
+    "SSH-Patator": 5000,
+    "DDoS": 11561,
+    "DoS GoldenEye": 56607,
+    "DoS Hulk": 57534,
+    "DoS Slowhttptest": 3078,
+    "DoS Slowloris": 3087,
+    "Web Attack Brute Force": 3000,
+    "Web Attack Sql Injection": 3000,
+    "Web Attack XSS": 3000,
+    "PortScan": 25637
+  },
+  "binary": {
+    "BENIGN": 72645,
+    "ATTACK": 181302
+  },
+  "excluded": {
+    "EXCLUDED_ARTIFACT": 90,
+    "UNCERTAIN": 0
+  },
+  "included_rows": 253947,
+  "per_run_labels": {
+    "D1-BENIGN/run1": {
+      "day": "D1",
+      "split": "train",
+      "BENIGN": 11972,
+      "EXCLUDED_ARTIFACT": 2
+    },
+    "D1-BENIGN/run2": {
+      "day": "D1",
+      "split": "train",
+      "BENIGN": 13948,
+      "EXCLUDED_ARTIFACT": 2
+    },
+    "D1-BENIGN/run3": {
+      "day": "D1",
+      "split": "train",
+      "BENIGN": 16826,
+      "EXCLUDED_ARTIFACT": 2
+    },
+    "D1-BENIGN/run4": {
+      "day": "D1",
+      "split": "val",
+      "BENIGN": 12879,
+      "EXCLUDED_ARTIFACT": 2
+    },
+    "D1-BENIGN/run5": {
+      "day": "D1",
+      "split": "test",
+      "BENIGN": 15308,
+      "EXCLUDED_ARTIFACT": 2
+    },
+    "D2-FTP/run1": {
+      "day": "D2",
+      "split": "train",
+      "BENIGN": 38,
+      "FTP-Patator": 1372,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-FTP/run2": {
+      "day": "D2",
+      "split": "train",
+      "BENIGN": 36,
+      "FTP-Patator": 1991,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-FTP/run3": {
+      "day": "D2",
+      "split": "train",
+      "BENIGN": 36,
+      "FTP-Patator": 2512,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-FTP/run4": {
+      "day": "D2",
+      "split": "val",
+      "BENIGN": 36,
+      "FTP-Patator": 1694,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-FTP/run5": {
+      "day": "D2",
+      "split": "test",
+      "BENIGN": 38,
+      "FTP-Patator": 2229,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-SSH/run1": {
+      "day": "D2",
+      "split": "train",
+      "BENIGN": 38,
+      "SSH-Patator": 700,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-SSH/run2": {
+      "day": "D2",
+      "split": "train",
+      "BENIGN": 36,
+      "SSH-Patator": 1000,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-SSH/run3": {
+      "day": "D2",
+      "split": "train",
+      "BENIGN": 36,
+      "SSH-Patator": 1300,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-SSH/run4": {
+      "day": "D2",
+      "split": "val",
+      "BENIGN": 36,
+      "SSH-Patator": 850,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D2-SSH/run5": {
+      "day": "D2",
+      "split": "test",
+      "BENIGN": 38,
+      "SSH-Patator": 1150,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-DDOS/run1": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 30,
+      "DDoS": 1626,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-DDOS/run2": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 28,
+      "DDoS": 2297,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-DDOS/run3": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 28,
+      "DDoS": 2996,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-DDOS/run4": {
+      "day": "D3",
+      "split": "val",
+      "BENIGN": 28,
+      "DDoS": 1984,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-DDOS/run5": {
+      "day": "D3",
+      "split": "test",
+      "BENIGN": 28,
+      "DDoS": 2658,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-GOLDENEYE/run1": {
+      "day": "D3",
+      "split": "train",
+      "DoS GoldenEye": 8670,
+      "BENIGN": 30,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-GOLDENEYE/run2": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 28,
+      "DoS GoldenEye": 11740,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-GOLDENEYE/run3": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 28,
+      "DoS GoldenEye": 13346,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-GOLDENEYE/run4": {
+      "day": "D3",
+      "split": "val",
+      "DoS GoldenEye": 10202,
+      "BENIGN": 28,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-GOLDENEYE/run5": {
+      "day": "D3",
+      "split": "test",
+      "BENIGN": 28,
+      "DoS GoldenEye": 12649,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-HULK/run1": {
+      "day": "D3",
+      "split": "train",
+      "DoS Hulk": 8718,
+      "BENIGN": 28,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-HULK/run2": {
+      "day": "D3",
+      "split": "train",
+      "DoS Hulk": 11982,
+      "BENIGN": 28,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-HULK/run3": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 28,
+      "DoS Hulk": 14011,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-HULK/run4": {
+      "day": "D3",
+      "split": "val",
+      "BENIGN": 28,
+      "DoS Hulk": 10091,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-HULK/run5": {
+      "day": "D3",
+      "split": "test",
+      "DoS Hulk": 12732,
+      "BENIGN": 28,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWHTTP/run1": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 38,
+      "DoS Slowhttptest": 560,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWHTTP/run2": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 36,
+      "DoS Slowhttptest": 496,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWHTTP/run3": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 36,
+      "DoS Slowhttptest": 880,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWHTTP/run4": {
+      "day": "D3",
+      "split": "val",
+      "BENIGN": 36,
+      "DoS Slowhttptest": 680,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWHTTP/run5": {
+      "day": "D3",
+      "split": "test",
+      "BENIGN": 38,
+      "DoS Slowhttptest": 462,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWLORIS/run1": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 38,
+      "DoS Slowloris": 560,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWLORIS/run2": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 36,
+      "DoS Slowloris": 800,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWLORIS/run3": {
+      "day": "D3",
+      "split": "train",
+      "BENIGN": 36,
+      "DoS Slowloris": 520,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWLORIS/run4": {
+      "day": "D3",
+      "split": "val",
+      "BENIGN": 36,
+      "DoS Slowloris": 680,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D3-SLOWLORIS/run5": {
+      "day": "D3",
+      "split": "test",
+      "BENIGN": 38,
+      "DoS Slowloris": 527,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-BRUTE/run1": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 38,
+      "Web Attack Brute Force": 420,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-BRUTE/run2": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 36,
+      "Web Attack Brute Force": 600,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-BRUTE/run3": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 36,
+      "Web Attack Brute Force": 780,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-BRUTE/run4": {
+      "day": "D4",
+      "split": "val",
+      "BENIGN": 36,
+      "Web Attack Brute Force": 510,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-BRUTE/run5": {
+      "day": "D4",
+      "split": "test",
+      "BENIGN": 38,
+      "Web Attack Brute Force": 690,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-SQLI/run1": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 38,
+      "Web Attack Sql Injection": 420,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-SQLI/run2": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 36,
+      "Web Attack Sql Injection": 600,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-SQLI/run3": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 36,
+      "Web Attack Sql Injection": 780,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-SQLI/run4": {
+      "day": "D4",
+      "split": "val",
+      "BENIGN": 36,
+      "Web Attack Sql Injection": 510,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-SQLI/run5": {
+      "day": "D4",
+      "split": "test",
+      "BENIGN": 38,
+      "Web Attack Sql Injection": 690,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-XSS/run1": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 38,
+      "Web Attack XSS": 420,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-XSS/run2": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 36,
+      "Web Attack XSS": 600,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-XSS/run3": {
+      "day": "D4",
+      "split": "train",
+      "BENIGN": 36,
+      "Web Attack XSS": 780,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-XSS/run4": {
+      "day": "D4",
+      "split": "val",
+      "BENIGN": 36,
+      "Web Attack XSS": 510,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D4-XSS/run5": {
+      "day": "D4",
+      "split": "test",
+      "BENIGN": 38,
+      "Web Attack XSS": 690,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-ACK/run1": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-ACK/run2": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-ACK/run3": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-ACK/run4": {
+      "day": "D5",
+      "split": "val",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-ACK/run5": {
+      "day": "D5",
+      "split": "test",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-FIN/run1": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-FIN/run2": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-FIN/run3": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-FIN/run4": {
+      "day": "D5",
+      "split": "val",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-FIN/run5": {
+      "day": "D5",
+      "split": "test",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-NULL/run1": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-NULL/run2": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-NULL/run3": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-NULL/run4": {
+      "day": "D5",
+      "split": "val",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-NULL/run5": {
+      "day": "D5",
+      "split": "test",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-SYN/run1": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-SYN/run2": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-SYN/run3": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-SYN/run4": {
+      "day": "D5",
+      "split": "val",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-SYN/run5": {
+      "day": "D5",
+      "split": "test",
+      "PortScan": 1024,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-UDP/run1": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 18,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-UDP/run2": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 16,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-UDP/run3": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 16,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-UDP/run4": {
+      "day": "D5",
+      "split": "val",
+      "PortScan": 16,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-UDP/run5": {
+      "day": "D5",
+      "split": "test",
+      "PortScan": 16,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-XMAS/run1": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-XMAS/run2": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-XMAS/run3": {
+      "day": "D5",
+      "split": "train",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-XMAS/run4": {
+      "day": "D5",
+      "split": "val",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    },
+    "D5-XMAS/run5": {
+      "day": "D5",
+      "split": "test",
+      "PortScan": 1021,
+      "EXCLUDED_ARTIFACT": 1
+    }
+  },
+  "per_day": {
+    "D1": 70933,
+    "D2": 15166,
+    "D3": 132659,
+    "D4": 9552,
+    "D5": 25637
+  },
+  "per_split": {
+    "train": 152632,
+    "val": 46053,
+    "test": 55262
+  },
+  "split_rule": {
+    "train_runs": [
+      1,
+      2,
+      3
+    ],
+    "val_runs": [
+      4
+    ],
+    "test_runs": [
+      5
+    ],
+    "unlisted_runs_to_train": []
+  },
+  "constant_or_zero_columns": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Fwd Bytes/Bulk Avg",
+    "Fwd Packet/Bulk Avg",
+    "Fwd Bulk Rate Avg"
+  ],
+  "leakage_check": {
+    "identity_columns_in_features": [],
+    "passed": true
+  }
+}
