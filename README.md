@@ -102,7 +102,6 @@ XGBoost 3.4.1 with the 68 features: a first model decides attack or benign, a se
 - One simulated network with one switch, scripted benign clients and five protocols (HTTP, FTP, SSH, DNS, ICMP). Good results here do not show how a model
   behaves in a real company network.
 - The attacks come from controlled generators in the style of the named tools (Hulk, GoldenEye, Patator ...), not from the original tools. The port scans are real Nmap scans.
-- Heartbleed, botnet and infiltration traffic are not included.
 
 ## Licence and citation
 
